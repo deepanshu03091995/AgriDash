@@ -10,6 +10,7 @@ import Labor from './pages/Labor.jsx';
 import Equipment from './pages/Equipment.jsx';
 import Expenses from './pages/Expenses.jsx';
 import Tasks from './pages/Tasks.jsx';
+import Reports from './pages/Reports.jsx';
 
 export default function App() {
   return (
@@ -31,8 +32,9 @@ export default function App() {
             <Route path="/equipment" element={<Equipment />} />
             <Route path="/expenses" element={<Expenses />} />
             <Route path="/tasks" element={<Tasks />} />
+            <Route path="/reports" element={<Reports />} />
+            <Route path="*" element={<Navigate to="/" replace />} />
           </Route>
-          <Route path="*" element={<Navigate to="/login" replace />} />
         </Routes>
       </BrowserRouter>
     </AuthProvider>
