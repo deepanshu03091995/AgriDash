@@ -2,6 +2,16 @@
 
 A modern, responsive **Farm Management Dashboard** built with the **MERN stack** (MongoDB, Express.js, React.js, Node.js). It helps small and medium-sized farms run their entire operation digitally — fields, crops, labor, equipment, expenses, tasks, and reports — instead of paper records or spreadsheets.
 
+## Screenshots
+
+![Dashboard — summary cards, expense charts, upcoming tasks, harvest schedule, recent expenses](docs/screenshots/dashboard.jpg)
+
+| | |
+| --- | --- |
+| ![Login](docs/screenshots/login.jpg) | ![Field Management](docs/screenshots/fields.jpg) |
+| ![Tasks list](docs/screenshots/tasks.jpg) | ![Tasks calendar](docs/screenshots/tasks-calendar.jpg) |
+| ![Expense Management](docs/screenshots/expenses.jpg) | ![Reports & Analytics](docs/screenshots/reports.jpg) |
+
 ## Features
 
 - **Dashboard** — total fields, active crops, workers, monthly expenses, upcoming tasks, upcoming harvests, expense charts (Recharts).
@@ -51,7 +61,8 @@ farm-management-dashboard/
 │       ├── components/         # Layout(sidebar+topbar), Modal, DataTable, Form, ui, ProtectedRoute
 │       ├── pages/              # Login, Dashboard, Fields, Crops, Labor, Equipment, Expenses, Tasks, Reports
 │       └── utils/format.js
-└── docs/API.md                 # REST API reference
+├── docs/API.md                 # REST API reference
+└── docs/screenshots/           # app screenshots used in this README
 ```
 
 ## Quick start with Docker
