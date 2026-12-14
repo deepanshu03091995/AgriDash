@@ -4,6 +4,8 @@ import ProtectedRoute from './components/ProtectedRoute.jsx';
 import Layout from './components/Layout.jsx';
 import Login from './pages/Login.jsx';
 import Dashboard from './pages/Dashboard.jsx';
+import Fields from './pages/Fields.jsx';
+import Crops from './pages/Crops.jsx';
 
 export default function App() {
   return (
@@ -19,6 +21,8 @@ export default function App() {
             }
           >
             <Route path="/" element={<Dashboard />} />
+            <Route path="/fields" element={<Fields />} />
+            <Route path="/crops" element={<Crops />} />
           </Route>
           <Route path="*" element={<Navigate to="/login" replace />} />
         </Routes>
