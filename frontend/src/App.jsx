@@ -9,6 +9,7 @@ import Crops from './pages/Crops.jsx';
 import Labor from './pages/Labor.jsx';
 import Equipment from './pages/Equipment.jsx';
 import Expenses from './pages/Expenses.jsx';
+import Tasks from './pages/Tasks.jsx';
 
 export default function App() {
   return (
@@ -29,6 +30,7 @@ export default function App() {
             <Route path="/labor" element={<Labor />} />
             <Route path="/equipment" element={<Equipment />} />
             <Route path="/expenses" element={<Expenses />} />
+            <Route path="/tasks" element={<Tasks />} />
           </Route>
           <Route path="*" element={<Navigate to="/login" replace />} />
         </Routes>
